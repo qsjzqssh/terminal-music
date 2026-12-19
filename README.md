@@ -7,7 +7,7 @@ Terminal Music 是一个本地运行的终端风音乐播放器，支持搜索�
 
 当前发布版本：**v1.10.0（build 16）· macOS Apple Silicon（arm64）**。
 
-![Terminal Music v1.10.0 DMG 安装窗口](dmg-window.webp)
+![Terminal Music v1.10.0 正式界面截图](app-interface.png)
 
 ## ⚠️ 使用前请看：音源要求
 
